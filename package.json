@@ -1,0 +1,32 @@
+{
+  "name": "hotel-review-aggregator",
+  "version": "1.0.0",
+  "description": "A web application that aggregates hotel reviews from various online travel agencies.",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "axios": "^0.21.1",
+    "googleapis": "^39.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "ts-node": "^9.1.1",
+    "jest": "^26.6.0",
+    "@types/jest": "^26.0.0",
+    "@types/express": "^4.17.8"
+  },
+  "keywords": [
+    "hotel",
+    "reviews",
+    "aggregator",
+    "web",
+    "application"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
